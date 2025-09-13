@@ -1,0 +1,9 @@
+0.Create a clone (git clone link from github)
+
+1. Create or insert a file. (ex: text.txt or index.html)
+
+2.Add (git add name.extension)
+
+3.Commit (git commit -m "Created text.html or any command")
+
+4.Push (git push origin main)
